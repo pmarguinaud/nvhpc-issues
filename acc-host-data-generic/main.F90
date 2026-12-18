@@ -5,8 +5,8 @@
 !
 ! Expected: SUB_FAIL compiles and the call resolves to RECV2 (rank 2; there
 ! is no DEVICE specific).
-! Observed (23.11, 24.7, 26.11): S-0155 in SUB_FAIL; -Mdetail says that
-! double precision(:,:) is not compatible with double precision(:,:).
+! Observed (23.11, 24.7, 26.5, 26.9, 26.11): S-0155 in SUB_FAIL; -Mdetail says
+! that double precision(:,:) is not compatible with double precision(:,:).
 ! SUB_OK (same call inside !$ACC DATA PRESENT) compiles; calling the
 ! specific RECV2 directly also compiles; -cuda does not change the result.
 !
